@@ -1,11 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap');
-* {
-    margin: 0;
+body { 
+    margin: 20px;
     padding: 0;
-    box-sizing: border-box;
-}
-
-body {
     background: linear-gradient(to bottom, #FCC8D1, #FEF2F4);
     overflow: hidden;
     height: 100vh;
@@ -27,6 +23,10 @@ h1 {
     z-index: 10; 
 }
 
+h6 {
+    font-size: 10px;
+}
+
 .flower {
     position: absolute;
     font-size: 60px;
@@ -37,5 +37,19 @@ h1 {
 @keyframes fall {
     to {
         transform: translateY(100vh);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #flower-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 2.5rem; 
     }
 }
